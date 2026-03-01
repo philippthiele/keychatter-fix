@@ -4,8 +4,7 @@ After=local-fs.target
 
 [Service]
 Type=simple
-# Adjust the path and key list for your setup:
-ExecStart=/usr/bin/python3 /path/to/keychatter_fix.py --keys KEY_N,KEY_E,KEY_Y,KEY_I -t 30
+ExecStart=/usr/bin/python3 /home/philipp/github/keychatter-fix/keychatter_fix.py -k usb-Logitech_USB_Receiver-event-kbd --keys KEY_I,KEY_N,KEY_Y,KEY_W,KEY_A -t 50
 Restart=on-failure
 RestartSec=3
 

@@ -78,6 +78,21 @@ To run automatically at boot:
 
 Check status with `sudo systemctl status keychatter-fix`.
 
+### Adding or removing keys
+
+To change which keys are debounced or adjust the threshold, edit the service file:
+
+```bash
+sudo systemctl edit --full keychatter-fix
+```
+
+Update the `--keys` list or `-t` value in the `ExecStart=` line, then reload and restart:
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl restart keychatter-fix
+```
+
 ## Common key names
 
 | Key | Name |
